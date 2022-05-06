@@ -8,8 +8,9 @@
 | **VendorClass** | Key | String | Vendor class. Use an empty string for standard option class. | |
 | **Name** | Required | String | Option name. | |
 | **Type** | Required | String | Option data type. | `Byte`, `Word`, `Dword`, `DwordDword`, `IPv4Address`, `String`, `BinaryData`, `EncapsulatedData` |
-| **Multivalued** | Write | Boolean | Whether option is multivalued or not. | |
+| **Multivalued** | Write | Boolean | Whether option is multi-valued or not. | |
 | **Description** | Write | String | Option description. | |
+| **DefaultValue** | Write | String | Default value for the option. | |
 | **AddressFamily** | Key | String | Class address family. Currently needs to be IPv4. | `IPv4` |
 | **Ensure** | Write | String | Whether the DHCP server class should exist. | `Present`, `Absent` |
 
@@ -60,6 +61,18 @@ configuration Example
         AddressFamily = 'IPv4'
         VendorClass   = ''  #default option class
         Description   = 'Sample description'
+    }
+
+    xDhcpServerOptionDefinition 'DHCPServerOptionDefinition3'
+    {
+        Ensure        = 'Present'
+        Name          = 'PXEClient'
+        OptionID      = '060'
+        Type          = 'String'
+        AddressFamily = 'IPv4'
+        VendorClass   = ''  #default option class
+        Description   = 'Sample description'
+        DefaultValue  = 'PXEClient'
     }
 }
 ```
