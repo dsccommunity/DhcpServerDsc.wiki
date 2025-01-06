@@ -1,6 +1,6 @@
 # Welcome to the xDhcpServer wiki
 
-<sup>*xDhcpServer v3.1.2-preview0001*</sup>
+<sup>*xDhcpServer v3.1.2-preview0002*</sup>
 
 Here you will find all the information you need to make use of the xDhcpServer
 DSC resources in the latest release. This includes details of the resources
