@@ -30,7 +30,7 @@ This example creates a new DHCP Server class.
 configuration Example
 {
     Import-DscResource -ModuleName 'PSDscResources' -ModuleVersion '2.12.0.0'
-    Import-DscResource -moduleName 'xDhcpServer'
+    Import-DscResource -moduleName 'DhcpServerDsc'
 
     WindowsFeature 'DHCP'
     {

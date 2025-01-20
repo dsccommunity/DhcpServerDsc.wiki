@@ -32,7 +32,7 @@ This example sets an option ID 8 (cookie servers) on a a reserved IP level.
 configuration Example
 {
     Import-DscResource -ModuleName 'PSDscResources' -ModuleVersion '2.12.0.0'
-    Import-DscResource -moduleName 'xDhcpServer'
+    Import-DscResource -moduleName 'DhcpServerDsc'
 
     WindowsFeature 'DHCP'
     {
