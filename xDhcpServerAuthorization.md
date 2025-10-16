@@ -1,5 +1,3 @@
-# xDhcpServerAuthorization
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -63,5 +61,6 @@ configuration Example
     }
 }
 ```
+
 
 

@@ -1,16 +1,14 @@
-# DhcpPolicyOptionValue
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
+| **AddressFamily** | Key | String | Address family. Currently needs to be IPv4. | `IPv4` |
 | **OptionId** | Key | UInt32 | Option ID, specify an integer between 1 and 255. | |
 | **PolicyName** | Key | String | Policy Name. | |
-| **Value** | Write | StringArray[] | Option data value. Could be an array of string for a multivalued option. | |
-| **ScopeId** | Write | String | Scope ID to get policy values from. Do not use it to get an option from server level. | |
 | **VendorClass** | Key | String | Vendor class. Use an empty string for default vendor class. | |
-| **AddressFamily** | Key | String | Address family. Currently needs to be IPv4. | `IPv4` |
 | **Ensure** | Write | String | Whether the DHCP option should exist. | `Present`, `Absent` |
+| **ScopeId** | Write | String | Scope ID to get policy values from. Do not use it to get an option from server level. | |
+| **Value** | Write | StringArray[] | Option data value. Could be an array of string for a multivalued option. | |
 
 ## Description
 
@@ -80,5 +78,6 @@ configuration Example
     }
 }
 ```
+
 
 

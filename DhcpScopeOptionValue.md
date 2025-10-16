@@ -1,16 +1,14 @@
-# DhcpScopeOptionValue
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **ScopeId** | Key | String | Scope ID to set the option. | |
-| **OptionId** | Key | UInt32 | Option ID, specify an integer between 1 and 255. | |
-| **Value** | Write | StringArray[] | Option data value. | |
-| **VendorClass** | Key | String | Vendor class. Use an empty string for default vendor class. | |
-| **UserClass** | Key | String | User class. Use an empty string for default user class. | |
 | **AddressFamily** | Key | String | Address family. Currently needs to be IPv4. | `IPv4` |
+| **OptionId** | Key | UInt32 | Option ID, specify an integer between 1 and 255. | |
+| **ScopeId** | Key | String | Scope ID to set the option. | |
+| **UserClass** | Key | String | User class. Use an empty string for default user class. | |
+| **VendorClass** | Key | String | Vendor class. Use an empty string for default vendor class. | |
 | **Ensure** | Write | String | Whether the DHCP option should exist. | `Present`, `Absent` |
+| **Value** | Write | StringArray[] | Option data value. | |
 
 ## Description
 
@@ -73,5 +71,6 @@ configuration Example
     }
 }
 ```
+
 
 

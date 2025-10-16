@@ -1,15 +1,13 @@
-# xDhcpServerReservation
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **ScopeID** | Key | String | ScopeId for which reservations are set | |
 | **IPAddress** | Key | String | IP address of the reservation for which the properties are modified | |
+| **ScopeID** | Key | String | ScopeId for which reservations are set | |
 | **ClientMACAddress** | Required | String | Client MAC Address to set on the reservation | |
-| **Name** | Write | String | Reservation name | |
 | **AddressFamily** | Write | String | Address family type | `IPv4` |
 | **Ensure** | Write | String | Whether option should be set or removed | `Present`, `Absent` |
+| **Name** | Write | String | Reservation name | |
 
 ## Description
 
@@ -50,5 +48,6 @@ configuration Example
     }
 }
 ```
+
 
 

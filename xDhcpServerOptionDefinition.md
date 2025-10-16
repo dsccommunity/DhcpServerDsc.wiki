@@ -1,18 +1,16 @@
-# xDhcpServerOptionDefinition
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
+| **AddressFamily** | Key | String | Class address family. Currently needs to be IPv4. | `IPv4` |
 | **OptionId** | Key | UInt32 | Option ID, specify a number between 1 and 255. | |
 | **VendorClass** | Key | String | Vendor class. Use an empty string for standard option class. | |
 | **Name** | Required | String | Option name. | |
 | **Type** | Required | String | Option data type. | `Byte`, `Word`, `Dword`, `DwordDword`, `IPv4Address`, `String`, `BinaryData`, `EncapsulatedData` |
-| **Multivalued** | Write | Boolean | Whether option is multi-valued or not. | |
-| **Description** | Write | String | Option description. | |
 | **DefaultValue** | Write | String | Default value for the option. | |
-| **AddressFamily** | Key | String | Class address family. Currently needs to be IPv4. | `IPv4` |
+| **Description** | Write | String | Option description. | |
 | **Ensure** | Write | String | Whether the DHCP server class should exist. | `Present`, `Absent` |
+| **Multivalued** | Write | Boolean | Whether option is multi-valued or not. | |
 
 ## Description
 
@@ -76,5 +74,6 @@ configuration Example
     }
 }
 ```
+
 
 

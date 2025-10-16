@@ -1,15 +1,13 @@
-# DhcpServerOptionValue
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **OptionId** | Key | UInt32 | Option ID, specify an integer between 1 and 255. | |
-| **Value** | Write | StringArray[] | Option data value. Could be an array of string for a multivalued option. | |
-| **VendorClass** | Key | String | Vendor class. Use an empty string for default vendor class. | |
-| **UserClass** | Key | String | User class. Use an empty string for default user class. | |
 | **AddressFamily** | Key | String | Address family. Currently needs to be IPv4. | `IPv4` |
+| **OptionId** | Key | UInt32 | Option ID, specify an integer between 1 and 255. | |
+| **UserClass** | Key | String | User class. Use an empty string for default user class. | |
+| **VendorClass** | Key | String | Vendor class. Use an empty string for default vendor class. | |
 | **Ensure** | Write | String | Whether the DHCP option should exist. | `Present`, `Absent` |
+| **Value** | Write | StringArray[] | Option data value. Could be an array of string for a multivalued option. | |
 
 ## Description
 
@@ -49,5 +47,6 @@ configuration Example
     }
 }
 ```
+
 
 

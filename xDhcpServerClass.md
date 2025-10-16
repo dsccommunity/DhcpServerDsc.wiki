@@ -1,15 +1,13 @@
-# xDhcpServerClass
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
+| **AddressFamily** | Key | String | Class address family. Currently needs to be IPv4 | `IPv4` |
+| **AsciiData** | Key | String | Class Data, in ASCII format | |
+| **Ensure** | Key | String | Whether the DHCP server Class should exist | `Present`, `Absent` |
 | **Name** | Key | String | Class Name | |
 | **Type** | Key | String | Class Type, Vendor or User | `Vendor`, `User` |
-| **AsciiData** | Key | String | Class Data, in ASCII format | |
 | **Description** | Write | String | Class Description | |
-| **AddressFamily** | Key | String | Class address family. Currently needs to be IPv4 | `IPv4` |
-| **Ensure** | Key | String | Whether the DHCP server Class should exist | `Present`, `Absent` |
 
 ## Description
 
@@ -49,5 +47,6 @@ configuration Example
     }
 }
 ```
+
 
 

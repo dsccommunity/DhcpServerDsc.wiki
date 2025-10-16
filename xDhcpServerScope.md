@@ -1,19 +1,17 @@
-# xDhcpServerScope
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **ScopeId** | Key | String | ScopeId for the given scope | |
+| **IPEndRange** | Required | String | Ending address to set for this scope | |
+| **IPStartRange** | Required | String | Starting address to set for this scope | |
 | **Name** | Required | String | Name of DHCP Scope | |
 | **SubnetMask** | Required | String | Subnet mask for the scope specified in IP address format | |
-| **IPStartRange** | Required | String | Starting address to set for this scope | |
-| **IPEndRange** | Required | String | Ending address to set for this scope | |
+| **AddressFamily** | Write | String | Address family type | `IPv4` |
 | **Description** | Write | String | Description of DHCP Scope | |
+| **Ensure** | Write | String | Whether scope should be set or removed | `Present`, `Absent` |
 | **LeaseDuration** | Write | String | Time interval for which an IP address should be leased | |
 | **State** | Write | String | Whether scope should be active or inactive | `Active`, `Inactive` |
-| **AddressFamily** | Write | String | Address family type | `IPv4` |
-| **Ensure** | Write | String | Whether scope should be set or removed | `Present`, `Absent` |
 
 ## Description
 
@@ -62,5 +60,6 @@ configuration Example
     }
 }
 ```
+
 
 
